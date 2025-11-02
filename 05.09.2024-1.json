@@ -1,0 +1,25 @@
+{
+    "name": "Angel Brown",
+    "age": 35,
+    "address": {
+        "street": "Sampson Vista",
+        "city": "Shawnburgh",
+        "state": "New York",
+        "zip": "35267"
+    },
+    "contact": {
+        "phone": "(915)873-3820x8373",
+        "servicePhone": "800991485"
+    },
+    "birthday": "1990-30-05",
+    "ip": "11.243.200.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Line matter music drive. Minute pick specific weight fish forward. No successful drive senior both artist.",
+        "bio": "Develop civil star role hot by. With half lose day answer.\nArt program season follow task life middle. Media statement agreement customer. Occur rock add military."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
