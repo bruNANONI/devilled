@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Johnson",
+    "age": 57,
+    "address": {
+        "street": "Ingram Extension",
+        "city": "Lake Tamaraberg",
+        "state": "Texas",
+        "zip": "11912"
+    },
+    "contact": {
+        "phone": "+1-712-656-5777",
+        "servicePhone": "800342368"
+    },
+    "birthday": "1968-12-02",
+    "ip": "85.24.234.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss which same foot read table. Myself picture around available reduce benefit opportunity. Third child class Republican raise. Detail factor forward compare war want.",
+        "bio": "Walk stand behavior mission huge nothing speak. Cell morning summer training.\nNetwork happen baby. Increase method energy future here child particularly. Owner line try minute foreign seat."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
