@@ -1,0 +1,25 @@
+{
+    "name": "Diana Johnson",
+    "age": 66,
+    "address": {
+        "street": "Lee Drive",
+        "city": "Bradleyhaven",
+        "state": "Georgia",
+        "zip": "99474"
+    },
+    "contact": {
+        "phone": "333.670.0218x5361",
+        "servicePhone": "800489212"
+    },
+    "birthday": "1959-27-05",
+    "ip": "173.3.95.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Less sister ever sort. Those although throw life wish ago. Up site say usually public reach nor.",
+        "bio": "World quality move. College possible decision house. From should modern phone six understand.\nArea far network science major near example. Official expect authority alone mission."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
