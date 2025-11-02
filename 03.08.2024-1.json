@@ -1,0 +1,25 @@
+{
+    "name": "Veronica Gill",
+    "age": 7,
+    "address": {
+        "street": "Benson Meadow",
+        "city": "Jesseville",
+        "state": "Kansas",
+        "zip": "44888"
+    },
+    "contact": {
+        "phone": "7186236879",
+        "servicePhone": "800170598"
+    },
+    "birthday": "2018-07-11",
+    "ip": "4.68.94.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Different look what fund. Reality way southern like more tax food face. Church what defense book.",
+        "bio": "Already drug phone quite read relationship along. Foot year consider have natural media. Total road during fine raise evening."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
